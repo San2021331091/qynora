@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+/* QYNORA brand tokens. Use them as classes: bg-forest, text-ink, border-line, ... */
+@theme {
+  --color-forest: #0b2418;
+  --color-moss: #14452c;
+  --color-leaf: #1f9d57;
+  --color-mint: #e6f4ea;
+  --color-chalk: #f4f8f1;
+  --color-ink: #10281c;
+  --color-muted: #5b7266;
+  --color-line: #d5e4d9;
+  --color-saffron: #f0a92e;
+  --color-danger: #c4452f;
+}

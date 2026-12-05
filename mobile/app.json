@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "QYNORA",
+    "slug": "qynora",
+    "version": "0.1.0",
+    "scheme": "qynora",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.sustaetherix.qynora" },
+    "android": { "package": "com.sustaetherix.qynora" }
+  }
+}
