@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# Model weights are downloaded, not committed: run download_model.py
+models/
+.hf-cache/

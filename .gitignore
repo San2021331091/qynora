@@ -5,3 +5,9 @@ dist/
 *.log
 .DS_Store
 .expo/
+
+# Qynora ML service (weights via ml-service/download_model.py)
+ml-service/.venv/
+ml-service/models/
+ml-service/.hf-cache/
+__pycache__/

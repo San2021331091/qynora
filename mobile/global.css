@@ -3,14 +3,25 @@
 
 /* QYNORA brand tokens. Use them as classes: bg-forest, text-ink, border-line, ... */
 @theme {
-  --color-forest: #0b2418;
-  --color-moss: #14452c;
-  --color-leaf: #1f9d57;
-  --color-mint: #e6f4ea;
-  --color-chalk: #f4f8f1;
-  --color-ink: #10281c;
-  --color-muted: #5b7266;
-  --color-line: #d5e4d9;
-  --color-saffron: #f0a92e;
-  --color-danger: #c4452f;
+  --color-forest: #0a2e1f;
+  --color-moss: #14532d;
+  --color-leaf: #16a34a;
+  --color-sprout: #4ade80;
+  --color-mint: #dcfce7;
+  --color-chalk: #f2f7ee;
+  --color-cream: #fffbeb;
+  --color-ink: #0f2a1d;
+  --color-muted: #5f7568;
+  --color-line: #d9e8dc;
+  --color-saffron: #f59e0b;
+  --color-amber-soft: #fef3c7;
+  --color-violet: #7c3aed;
+  --color-violet-soft: #ede9fe;
+  --color-sky: #0284c7;
+  --color-sky-soft: #e0f2fe;
+  --color-coral: #f97316;
+  --color-coral-soft: #ffedd5;
+  --color-rose: #e11d48;
+  --color-rose-soft: #ffe4e6;
+  --color-danger: #dc2626;
 }

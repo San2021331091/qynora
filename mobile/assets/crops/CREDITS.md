@@ -1,0 +1,8 @@
+# Photo credits (Wikimedia Commons, freely licensed)
+- boro-rice.jpg — Bali rice fields, East Bali (Wikimedia Commons)
+- potato.jpg — CSIRO ScienceImage 4062 Potato plants, Atherton QLD (Wikimedia Commons)
+- tomato.jpg — Solanum lycopersicum Cuor di Bue oxheart tomato (SaatPilot) (Wikimedia Commons)
+- chilli.jpg — Piment (pilipily) (Wikimedia Commons)
+- mustard.jpg — Punjabi Mustard Flowers (Wikimedia Commons)
+- rice-blast.jpg — Rice blast Magnaporthe grisea (Wikimedia Commons)
+- late-blight.jpg — Late blight on potato leaf (Wikimedia Commons)
